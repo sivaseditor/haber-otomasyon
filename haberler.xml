@@ -1,28 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <haberler>
   <haber>
-    <id>100001</id>
-    <baslik>XML Haber Aktarım Testi</baslik>
-    <spot>Sivas Editör XML sisteminde bağımsız spot alanı test ediliyor.</spot>
+    <id>100003</id>
+    <baslik>XML Fotoğraf Aktarım Testi 2</baslik>
+    <spot>Otomatik fotoğraf aktarımı yeni ayarlarla test ediliyor.</spot>
     <detay><![CDATA[
-      <p>Bu haber, Sivas Editör otomatik haber aktarım sisteminin test edilmesi amacıyla hazırlanmıştır.</p>
-      <p>Başlık, spot, haber içeriği ve kategori alanlarının doğru aktarılması kontrol edilmektedir.</p>
-    ]]></detay>
-    <sehir>Sivas</sehir>
-    <kategori>Spor</kategori>
-  </haber>
-  <haber>
-    <id>100002</id>
-    <baslik>XML Görselli Haber Aktarım Testi</baslik>
-    <spot>Sivas Editör XML sisteminde otomatik fotoğraf aktarımı test ediliyor.</spot>
-    <detay><![CDATA[
-      <p>Bu haber, otomatik görsel aktarımını test etmek amacıyla hazırlanmıştır.</p>
-      <p>Haber görselinin sunucuya doğru şekilde aktarılması kontrol edilmektedir.</p>
+      <p>Sivas Editör XML haber aktarım sisteminde fotoğraf aktarımı test edilmektedir.</p>
     ]]></detay>
     <sehir>Sivas</sehir>
     <kategori>Spor</kategori>
     <fotograflar>
-      <fotograf fotoid="200001">https://raw.githubusercontent.com/sivaseditor/haber-otomasyon/main/IMG_2916.png</fotograf>
+      <fotograf>https://raw.githubusercontent.com/sivaseditor/haber-otomasyon/main/IMG_2916.png</fotograf>
     </fotograflar>
   </haber>
 </haberler>
