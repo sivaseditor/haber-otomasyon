@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<haberler>
+  <haber>
+    <id>100001</id>
+    <baslik>XML Haber Aktarım Testi</baslik>
+    <spot>Sivas Editör XML sisteminde bağımsız spot alanı test ediliyor.</spot>
+    <detay><![CDATA[
+      <p>Bu haber, Sivas Editör otomatik haber aktarım sisteminin test edilmesi amacıyla hazırlanmıştır.</p>
+      <p>Başlık, spot, haber içeriği ve kategori alanlarının doğru aktarılması kontrol edilmektedir.</p>
+    ]]></detay>
+    <sehir>Sivas</sehir>
+    <kategori>Spor</kategori>
+  </haber>
+</haberler>
