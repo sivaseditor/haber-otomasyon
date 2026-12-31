@@ -11,4 +11,18 @@
     <sehir>Sivas</sehir>
     <kategori>Spor</kategori>
   </haber>
+  <haber>
+    <id>100002</id>
+    <baslik>XML Görselli Haber Aktarım Testi</baslik>
+    <spot>Sivas Editör XML sisteminde otomatik fotoğraf aktarımı test ediliyor.</spot>
+    <detay><![CDATA[
+      <p>Bu haber, otomatik görsel aktarımını test etmek amacıyla hazırlanmıştır.</p>
+      <p>Haber görselinin sunucuya doğru şekilde aktarılması kontrol edilmektedir.</p>
+    ]]></detay>
+    <sehir>Sivas</sehir>
+    <kategori>Spor</kategori>
+    <fotograflar>
+      <fotograf fotoid="200001">https://raw.githubusercontent.com/sivaseditor/haber-otomasyon/main/IMG_2916.png</fotograf>
+    </fotograflar>
+  </haber>
 </haberler>
