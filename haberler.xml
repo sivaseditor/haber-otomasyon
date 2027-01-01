@@ -16,4 +16,17 @@
     <kategori>Gündem</kategori>
     <fotograflar></fotograflar>
   </haber>
+  <haber>
+    <id>100011</id>
+    <baslik>TEKNİK TEST - Google Drive görsel aktarımı</baslik>
+    <spot>Bu kayıt yalnızca görsel aktarım testi içindir. Yayınlanmamalıdır.</spot>
+    <detay><![CDATA[
+      <p>Sivas Editör otomasyonunda Google Drive üzerinden PNG görselinin haber paneline aktarılması sınanmaktadır. Görseldeki bilgiler haber olarak doğrulanmamıştır. Bu kayıt yayımlanmayacaktır.</p>
+    ]]></detay>
+    <sehir>Sivas</sehir>
+    <kategori>Gündem</kategori>
+    <fotograflar>
+      <fotograf>https://drive.google.com/uc?export=download&amp;id=18Paq-C8LhBPVVUO8aDDnzyu8aM5Lsott</fotograf>
+    </fotograflar>
+  </haber>
 </haberler>
