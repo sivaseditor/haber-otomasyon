@@ -1,16 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <haberler>
   <haber>
-    <id>100004</id>
-    <baslik>Sivas Editör Kategori ve SEO Testi</baslik>
-    <spot>XML otomasyonunda kategori eşleştirmesi ve SEO alanları test ediliyor.</spot>
+    <id>100005</id>
+    <baslik>Sivas Editör Özel SEO Testi</baslik>
+    <spot>Özel SEO bilgilerinin otomatik aktarımı test ediliyor.</spot>
     <detay><![CDATA[
-      <p>Sivas Editör haber otomasyonunda Türkçe karakter desteği ve otomatik kategori aktarımı test edilmektedir.</p>
-      <h2>Kategori aktarım testi</h2>
-      <p>Bu haber Kültür-Sanat kategorisine aktarılmalıdır.</p>
+      <p>Sivas Editör XML otomasyonunda özel SEO alanları test edilmektedir.</p>
+      <h2>SEO aktarım testi</h2>
+      <p>Bu haber Eğitim kategorisine aktarılmalıdır.</p>
     ]]></detay>
     <sehir>Sivas</sehir>
-    <kategori>Kültür-Sanat</kategori>
+    <kategori>Eğitim</kategori>
+    <seo_link>sivas-ozel-seo-denemesi</seo_link>
+    <seo_keywords>Sivas haberleri, yerel medya, otomasyon</seo_keywords>
+    <seo_description>Sivas Editör özel SEO açıklaması aktarım denemesi.</seo_description>
     <fotograflar>
       <fotograf>https://raw.githubusercontent.com/sivaseditor/haber-otomasyon/main/IMG_2916.png</fotograf>
     </fotograflar>
