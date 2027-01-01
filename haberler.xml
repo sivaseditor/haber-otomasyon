@@ -1,19 +1,40 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <haberler>
   <haber>
-    <id>100005</id>
-    <baslik>Sivas Editör Özel SEO Testi</baslik>
-    <spot>Özel SEO bilgilerinin otomatik aktarımı test ediliyor.</spot>
+    <id>100006</id>
+    <baslik>Toplu Aktarım Testi 1</baslik>
+    <spot>Gündem kategorisi toplu aktarım testi.</spot>
     <detay><![CDATA[
-      <p>Sivas Editör XML otomasyonunda özel SEO alanları test edilmektedir.</p>
-      <h2>SEO aktarım testi</h2>
-      <p>Bu haber Eğitim kategorisine aktarılmalıdır.</p>
+      <p>Birinci haber aktarım testi.</p>
+    ]]></detay>
+    <sehir>Sivas</sehir>
+    <kategori>Gündem</kategori>
+    <fotograflar>
+      <fotograf>https://raw.githubusercontent.com/sivaseditor/haber-otomasyon/main/IMG_2916.png</fotograf>
+    </fotograflar>
+  </haber>
+  <haber>
+    <id>100007</id>
+    <baslik>Toplu Aktarım Testi 2</baslik>
+    <spot>Eğitim kategorisi toplu aktarım testi.</spot>
+    <detay><![CDATA[
+      <p>İkinci haber aktarım testi.</p>
     ]]></detay>
     <sehir>Sivas</sehir>
     <kategori>Eğitim</kategori>
-    <seo_link>sivas-ozel-seo-denemesi</seo_link>
-    <seo_keywords>Sivas haberleri, yerel medya, otomasyon</seo_keywords>
-    <seo_description>Sivas Editör özel SEO açıklaması aktarım denemesi.</seo_description>
+    <fotograflar>
+      <fotograf>https://raw.githubusercontent.com/sivaseditor/haber-otomasyon/main/IMG_2916.png</fotograf>
+    </fotograflar>
+  </haber>
+  <haber>
+    <id>100008</id>
+    <baslik>Toplu Aktarım Testi 3</baslik>
+    <spot>Kültür-Sanat kategorisi toplu aktarım testi.</spot>
+    <detay><![CDATA[
+      <p>Üçüncü haber aktarım testi.</p>
+    ]]></detay>
+    <sehir>Sivas</sehir>
+    <kategori>Kültür-Sanat</kategori>
     <fotograflar>
       <fotograf>https://raw.githubusercontent.com/sivaseditor/haber-otomasyon/main/IMG_2916.png</fotograf>
     </fotograflar>
