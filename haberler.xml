@@ -1,14 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <haberler>
   <haber>
-    <id>100003</id>
-    <baslik>XML Fotoğraf Aktarım Testi 2</baslik>
-    <spot>Otomatik fotoğraf aktarımı yeni ayarlarla test ediliyor.</spot>
+    <id>100004</id>
+    <baslik>Sivas Editör Kategori ve SEO Testi</baslik>
+    <spot>XML otomasyonunda kategori eşleştirmesi ve SEO alanları test ediliyor.</spot>
     <detay><![CDATA[
-      <p>Sivas Editör XML haber aktarım sisteminde fotoğraf aktarımı test edilmektedir.</p>
+      <p>Sivas Editör haber otomasyonunda Türkçe karakter desteği ve otomatik kategori aktarımı test edilmektedir.</p>
+      <h2>Kategori aktarım testi</h2>
+      <p>Bu haber Kültür-Sanat kategorisine aktarılmalıdır.</p>
     ]]></detay>
     <sehir>Sivas</sehir>
-    <kategori>Spor</kategori>
+    <kategori>Kültür-Sanat</kategori>
     <fotograflar>
       <fotograf>https://raw.githubusercontent.com/sivaseditor/haber-otomasyon/main/IMG_2916.png</fotograf>
     </fotograflar>
