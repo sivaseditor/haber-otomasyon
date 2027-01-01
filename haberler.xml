@@ -1,18 +1,3 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <haberler>
-  <haber>
-    <id>100009</id>
-    <baslik>ChatGPT Otomatik Haber Aktarım Testi</baslik>
-    <spot>GitHub bağlantısı üzerinden doğrudan XML güncellemesi test ediliyor.</spot>
-    <detay><![CDATA[
-      <p>Bu içerik Sivas Editör otomasyonunun teknik testidir. Yayınlanmamalıdır.</p>
-      <h2>Otomatik aktarım testi</h2>
-      <p>Haber dosyası ChatGPT üzerinden güncellenmiştir.</p>
-    ]]></detay>
-    <sehir>Sivas</sehir>
-    <kategori>Gündem</kategori>
-    <fotograflar>
-      <fotograf>https://raw.githubusercontent.com/sivaseditor/haber-otomasyon/main/IMG_2916.png</fotograf>
-    </fotograflar>
-  </haber>
 </haberler>
