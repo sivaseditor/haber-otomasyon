@@ -1,40 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <haberler>
   <haber>
-    <id>100006</id>
-    <baslik>Toplu Aktarım Testi 1</baslik>
-    <spot>Gündem kategorisi toplu aktarım testi.</spot>
+    <id>100009</id>
+    <baslik>ChatGPT Otomatik Haber Aktarım Testi</baslik>
+    <spot>GitHub bağlantısı üzerinden doğrudan XML güncellemesi test ediliyor.</spot>
     <detay><![CDATA[
-      <p>Birinci haber aktarım testi.</p>
+      <p>Bu içerik Sivas Editör otomasyonunun teknik testidir. Yayınlanmamalıdır.</p>
+      <h2>Otomatik aktarım testi</h2>
+      <p>Haber dosyası ChatGPT üzerinden güncellenmiştir.</p>
     ]]></detay>
     <sehir>Sivas</sehir>
     <kategori>Gündem</kategori>
-    <fotograflar>
-      <fotograf>https://raw.githubusercontent.com/sivaseditor/haber-otomasyon/main/IMG_2916.png</fotograf>
-    </fotograflar>
-  </haber>
-  <haber>
-    <id>100007</id>
-    <baslik>Toplu Aktarım Testi 2</baslik>
-    <spot>Eğitim kategorisi toplu aktarım testi.</spot>
-    <detay><![CDATA[
-      <p>İkinci haber aktarım testi.</p>
-    ]]></detay>
-    <sehir>Sivas</sehir>
-    <kategori>Eğitim</kategori>
-    <fotograflar>
-      <fotograf>https://raw.githubusercontent.com/sivaseditor/haber-otomasyon/main/IMG_2916.png</fotograf>
-    </fotograflar>
-  </haber>
-  <haber>
-    <id>100008</id>
-    <baslik>Toplu Aktarım Testi 3</baslik>
-    <spot>Kültür-Sanat kategorisi toplu aktarım testi.</spot>
-    <detay><![CDATA[
-      <p>Üçüncü haber aktarım testi.</p>
-    ]]></detay>
-    <sehir>Sivas</sehir>
-    <kategori>Kültür-Sanat</kategori>
     <fotograflar>
       <fotograf>https://raw.githubusercontent.com/sivaseditor/haber-otomasyon/main/IMG_2916.png</fotograf>
     </fotograflar>
